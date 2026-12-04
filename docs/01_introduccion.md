@@ -43,3 +43,6 @@ Los principales interesados en el proyecto son:
 | Administrador de sistemas | Responsable técnico de la infraestructura informática | Detectar fallos, supervisar equipos y resolver incidencias |
 | Trabajadores | Usuarios habituales de los equipos y servicios informáticos | Disponer de equipos y servicios que funcionen correctamente |
 | Departamento de soporte técnico | Encargado de atender y solucionar problemas informáticos | Identificar rápidamente las incidencias y reducir el tiempo de resolución |
+---
+
+Documento elaborado para el Proyecto Intermodular de 2.º de ASIR.
