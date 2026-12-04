@@ -9,3 +9,6 @@ Este proyecto consiste en el diseño e implantación de un sistema de monitoriza
 ## Documentación
 
 En esta web se recoge la información, planificación y desarrollo del proyecto.
+## Estado del proyecto
+
+Documentación publicada correctamente mediante GitHub Pages.
