@@ -1,48 +1,62 @@
 # 1. Introducción
 
-## 1.1. Título del reto
+## 1.1. Título del proyecto
 
-Diseño e implantación de un sistema de monitorización de equipos y servicios informáticos para una pequeña empresa.
-## 1.2. Contexto
+**Diseño de una infraestructura TI virtualizada y una plataforma web centralizada para el catálogo de productos de UNIFAM.**
 
-El proyecto se plantea en el contexto de una pequeña empresa dedicada a la prestación de servicios, que cuenta con varios trabajadores y dispone de diferentes equipos informáticos para desarrollar sus actividades diarias.
+## 1.2. Presentación del proyecto
 
-La empresa depende de sus ordenadores, servidores y servicios de red para realizar tareas administrativas, almacenar información y mantener la comunicación entre sus trabajadores.
+Este proyecto tiene como finalidad diseñar una infraestructura informática virtualizada y desarrollar una plataforma web centralizada para UNIFAM (Unión Nacional de Fabricantes de Alfombras, Moquetas, Revestimientos e Industrias Afines y Auxiliares).
 
-Debido a la importancia de estos recursos tecnológicos, resulta necesario disponer de mecanismos que permitan conocer su estado y detectar posibles incidencias que puedan afectar al funcionamiento normal de la empresa.
-## 1.3. Problemática o necesidad
+La propuesta busca facilitar la difusión de los productos de las empresas asociadas mediante un catálogo digital común. La plataforma permitirá consultar los productos públicamente y ofrecerá a cada empresa herramientas para gestionar su propia información.
 
-Actualmente, la empresa no dispone de un sistema centralizado que permita conocer de forma continua el estado de sus equipos informáticos y servicios de red.
+Desde el ámbito de Administración de Sistemas Informáticos en Red (ASIR), el proyecto también contempla el diseño de los servicios necesarios para alojar la aplicación, gestionar los datos y garantizar un funcionamiento seguro y organizado.
 
-Esta situación dificulta la detección temprana de problemas, como fallos en los equipos, interrupciones de servicios o pérdidas de conectividad.
+## 1.3. Contexto y problemática
 
-Como consecuencia, las incidencias pueden descubrirse cuando ya están afectando al trabajo de los empleados, provocando interrupciones en la actividad diaria y retrasos en las tareas.
+Las empresas fabricantes pueden disponer de catálogos, imágenes y descripciones de sus productos en diferentes páginas web, documentos y otros soportes digitales. Esta dispersión dificulta que los clientes encuentren y comparen la oferta de las empresas asociadas desde un único lugar.
 
-Por tanto, existe la necesidad de mejorar el control y la supervisión de los recursos informáticos de la empresa, facilitando la identificación de incidencias y reduciendo su impacto en el funcionamiento de la organización.
-## 1.4. Objetivos
+Además, mantener la información actualizada en distintos medios puede generar duplicidades, diferencias entre versiones y dificultades de gestión.
 
-### Objetivo general
+Por ello, se plantea crear una plataforma común que centralice la presentación de los productos, facilite su consulta y permita que cada empresa gestione únicamente los contenidos que le corresponden.
 
-Diseñar e implantar un sistema de monitorización que permita supervisar el estado de los equipos informáticos y servicios de red de una pequeña empresa, facilitando la detección de incidencias y mejorando la disponibilidad de sus recursos tecnológicos.
+## 1.4. Objetivo general
 
-### Objetivos específicos
+Diseñar una infraestructura TI virtualizada y una plataforma web centralizada que permita a UNIFAM presentar los productos de sus empresas asociadas y facilitar la gestión independiente de sus respectivos catálogos.
 
-- Identificar los equipos informáticos y servicios que necesitan ser supervisados.
-- Establecer mecanismos para comprobar el estado y la disponibilidad de los recursos informáticos.
-- Facilitar la detección de fallos e incidencias en los equipos y servicios.
-- Centralizar la información relacionada con el estado de la infraestructura informática.
-- Mejorar la capacidad de respuesta ante posibles problemas técnicos.
-- Documentar el proceso de diseño, configuración y puesta en funcionamiento del sistema.
-## 1.5. Interesados
+## 1.5. Objetivos específicos
 
-Los principales interesados en el proyecto son:
+- Diseñar una infraestructura de servidor basada en tecnologías de virtualización y contenedores.
+- Configurar los servicios necesarios para alojar la plataforma web.
+- Crear un catálogo digital común para consultar los productos de las empresas asociadas.
+- Organizar los productos mediante categorías y características.
+- Permitir que cada empresa gestione sus propios productos.
+- Establecer usuarios, roles y permisos diferenciados.
+- Proteger la información mediante medidas básicas de seguridad.
+- Configurar copias de seguridad y procedimientos de recuperación.
+- Documentar la instalación, configuración y funcionamiento de la solución.
+- Realizar pruebas para comprobar el funcionamiento y la separación de permisos.
 
-| Interesado | Relación con el proyecto | Necesidad principal |
-|---|---|---|
-| Dirección de la empresa | Responsable de aprobar y supervisar el proyecto | Garantizar la disponibilidad de los recursos informáticos y reducir las interrupciones del servicio |
-| Administrador de sistemas | Responsable técnico de la infraestructura informática | Detectar fallos, supervisar equipos y resolver incidencias |
-| Trabajadores | Usuarios habituales de los equipos y servicios informáticos | Disponer de equipos y servicios que funcionen correctamente |
-| Departamento de soporte técnico | Encargado de atender y solucionar problemas informáticos | Identificar rápidamente las incidencias y reducir el tiempo de resolución |
+## 1.6. Interesados del proyecto
+
+Los principales interesados identificados son:
+
+| Interesado | Interés o responsabilidad |
+|---|---|
+| UNIFAM | Coordinación y supervisión general de la plataforma |
+| Empresas asociadas | Gestión y publicación de sus productos |
+| Clientes y visitantes | Consulta del catálogo de productos |
+| Administrador del sistema | Mantenimiento de la infraestructura y los servicios |
+| Administradores de cada empresa | Gestión de los contenidos de su organización |
+| Equipo de desarrollo | Diseño, configuración y documentación de la solución |
+
+## 1.7. Justificación de la propuesta
+
+La elección de esta propuesta responde a la posibilidad de desarrollar una solución que combine los conocimientos adquiridos durante el ciclo ASIR con una necesidad concreta de organización y difusión de información.
+
+El proyecto permite trabajar con sistemas Linux, virtualización, contenedores, servicios web, bases de datos, gestión de usuarios, seguridad, copias de respaldo y documentación técnica.
+
+Asimismo, una plataforma centralizada puede facilitar el acceso a la oferta de las empresas asociadas y mejorar la organización de sus catálogos digitales.
 ---
 
 Documento elaborado para el Proyecto Intermodular de 2.º de ASIR.
