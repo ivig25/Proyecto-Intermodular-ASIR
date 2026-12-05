@@ -2,61 +2,83 @@
 
 ## 3.1. Descripción general
 
-El proyecto consiste en diseñar e implantar un sistema centralizado de monitorización que permita supervisar los equipos informáticos, servidores y servicios de red de una pequeña empresa.
+El proyecto consiste en diseñar una infraestructura TI virtualizada y una plataforma web centralizada para UNIFAM, que permita presentar conjuntamente los productos de las empresas asociadas.
 
-La solución proporcionará información sobre el estado de la infraestructura tecnológica y facilitará la detección de incidencias.
+La solución facilitará la consulta pública de productos y permitirá que las empresas asociadas gestionen sus propios catálogos mediante cuentas de usuario y permisos diferenciados.
 
 ## 3.2. Alcance funcional
 
-El proyecto incluirá las siguientes funcionalidades:
+El proyecto contempla las siguientes funcionalidades:
 
-- Supervisión del estado de los equipos informáticos.
-- Monitorización de servidores y servicios de red.
-- Consulta de información sobre disponibilidad y funcionamiento.
-- Detección de anomalías e incidencias.
-- Visualización centralizada de los datos de monitorización.
-- Elaboración de documentación técnica sobre la instalación y configuración.
+- Consulta pública del catálogo de productos sin necesidad de iniciar sesión.
+- Visualización de información de cada producto, incluyendo nombre, descripción, empresa, categoría, material e imágenes disponibles.
+- Organización y clasificación de productos.
+- Gestión de productos por parte de las empresas asociadas.
+- Administración global de empresas, usuarios y contenidos.
+- Autenticación y gestión de permisos.
+- Separación de los datos de cada empresa para impedir modificaciones no autorizadas.
+- Documentación técnica de la infraestructura y de la aplicación.
 
-## 3.3. Elementos incluidos
+## 3.3. Alcance de infraestructura
 
-Dentro del proyecto se contemplan:
+Se contempla diseñar e implementar un entorno virtualizado de laboratorio que incluya:
 
-- Diseño de la infraestructura de monitorización.
-- Selección de una herramienta adecuada.
-- Preparación del entorno de pruebas.
-- Instalación y configuración del sistema.
-- Incorporación de equipos y servicios supervisados.
-- Realización de pruebas de funcionamiento.
-- Documentación del proceso y de los resultados.
+- Sistema operativo Linux.
+- Servidor web Apache.
+- Aplicación web WordPress y PHP.
+- Base de datos MariaDB.
+- Contenedores gestionados mediante Docker Compose.
+- Configuración de los servicios de red necesarios.
+- Acceso administrativo seguro mediante SSH.
 
-## 3.4. Elementos excluidos
+## 3.4. Seguridad y mantenimiento
+
+La propuesta incluirá:
+
+- Gestión de usuarios y roles.
+- Aplicación del principio de mínimo privilegio.
+- Separación de permisos entre empresas.
+- Protección de las comunicaciones mediante HTTPS cuando corresponda.
+- Configuración básica de cortafuegos.
+- Actualización de los componentes.
+- Copias de seguridad de la base de datos y los datos necesarios.
+- Pruebas de restauración.
+
+## 3.5. Elementos excluidos
 
 Quedan fuera del alcance inicial:
 
-- Desarrollo de una herramienta de monitorización desde cero.
-- Supervisión de infraestructuras externas que no pertenezcan a la empresa.
-- Sustitución completa de los equipos informáticos existentes.
-- Implantación de un sistema avanzado de gestión empresarial.
-- Automatización de todas las tareas de mantenimiento.
+- Pasarela de pagos y comercio electrónico.
+- Gestión de pedidos y facturación.
+- Control de inventario y logística.
+- Integración con sistemas ERP.
+- Aplicaciones móviles nativas.
+- Despliegue definitivo en producción.
+- Alta disponibilidad avanzada.
 
-## 3.5. Tecnologías y recursos previstos
+## 3.6. Tecnologías y herramientas previstas
 
-Para desarrollar el proyecto se prevé utilizar:
+| Tecnología | Utilidad |
+|---|---|
+| Linux | Sistema operativo del servidor |
+| Docker Compose | Gestión de los servicios virtualizados |
+| Apache | Servidor web |
+| WordPress | Plataforma web |
+| PHP | Tecnología de la aplicación |
+| MariaDB | Sistema gestor de bases de datos |
+| Git y GitHub | Control de versiones |
+| MkDocs | Documentación técnica |
 
-- Sistemas operativos Linux y Windows en función de los equipos disponibles.
-- Una herramienta de monitorización compatible con la infraestructura.
-- Protocolos de red necesarios para recopilar información.
-- Equipos informáticos y máquinas virtuales para las pruebas.
-- GitHub para almacenar y documentar el proyecto.
+La selección definitiva y la configuración de estas tecnologías se concretarán durante la fase de diseño y desarrollo.
 
-La selección definitiva de la herramienta y las tecnologías dependerá de las necesidades y características del entorno de pruebas.
-
-## 3.6. Resultados esperados
+## 3.7. Resultados esperados
 
 Al finalizar el proyecto se espera disponer de:
 
-- Un sistema de monitorización instalado y configurado.
-- Una infraestructura de pruebas supervisada.
-- Información centralizada sobre el estado de los equipos y servicios.
-- Pruebas que demuestren el funcionamiento de la solución.
-- Documentación técnica de la instalación, configuración y resultados.
+- Una infraestructura TI virtualizada y documentada.
+- Una plataforma web funcional para presentar los productos de UNIFAM.
+- Un catálogo común de productos y empresas.
+- Gestión diferenciada de usuarios y permisos.
+- Una base de datos organizada.
+- Medidas básicas de seguridad y copias de respaldo.
+- Pruebas que permitan verificar el funcionamiento de la solución.
